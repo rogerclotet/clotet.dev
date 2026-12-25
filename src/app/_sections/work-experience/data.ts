@@ -16,7 +16,8 @@ const workExperience = [
 		logo: "/jobs/pensero.png",
 		url: "https://pensero.ai",
 		period: "June 2026 - Present",
-		text: `I build an AI-powered engineering performance platform at Pensero, helping leaders understand delivery, code quality, and the impact of AI across their organization.`,
+		text: `At Pensero, I work on a platform that helps companies transition to a more agentic approach to software development.
+We give engineering leaders visibility into how their teams work, where AI agents are improving productivity, and how these changes affect delivery and code quality.`,
 	},
 	{
 		title: "Senior Software Engineer",
@@ -65,7 +66,8 @@ const translations = {
 	ca: {
 		Pensero: {
 			period: "Juny de 2026 - Actualitat",
-			text: "A Pensero desenvolupo una plataforma d'anàlisi del rendiment dels equips d'enginyeria amb intel·ligència artificial. Ajuda els responsables a entendre el lliurament de programari, la qualitat del codi i l'impacte de la IA a tota l'organització.",
+			text: `A Pensero treballo en una plataforma que ajuda les empreses a incorporar agents d'IA al procés de desenvolupament de programari.
+Ajudem els responsables d'enginyeria a entendre com treballen els seus equips, en quines tasques els agents d'IA milloren la productivitat i com afecten aquests canvis el lliurament de programari i la qualitat del codi.`,
 		},
 		Eventbrite: {
 			period: "Juny de 2024 - Juny de 2026",
@@ -96,7 +98,8 @@ Bona part de la meva feina se centrava en la concurrència i l'alta disponibilit
 	es: {
 		Pensero: {
 			period: "Junio de 2026 - Actualidad",
-			text: "En Pensero desarrollo una plataforma de análisis del rendimiento de los equipos de ingeniería con inteligencia artificial. Ayuda a los responsables a entender la entrega de software, la calidad del código y el impacto de la IA en toda la organización.",
+			text: `En Pensero trabajo en una plataforma que ayuda a las empresas a incorporar agentes de IA al proceso de desarrollo de software.
+Ayudamos a los responsables de ingeniería a entender cómo trabajan sus equipos, en qué tareas los agentes de IA mejoran la productividad y cómo afectan estos cambios a la entrega de software y a la calidad del código.`,
 		},
 		Eventbrite: {
 			period: "Junio de 2024 - Junio de 2026",
