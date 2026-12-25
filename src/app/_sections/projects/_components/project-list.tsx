@@ -35,11 +35,7 @@ export default function ProjectList({ projects }: { projects: Project[] }) {
 	return (
 		<div className="grid grid-cols-1 gap-4 lg:grid-cols-2 lg:gap-8">
 			{projects.map((project) => (
-				<div
-					key={project.slug}
-					id={`project-${project.slug}`}
-					className={cn(project.featured && "lg:col-span-2")}
-				>
+				<div key={project.slug} id={`project-${project.slug}`}>
 					<ProjectDialog
 						project={project}
 						className={cn(

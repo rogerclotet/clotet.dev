@@ -32,10 +32,10 @@ export default function ProjectDialog({
 	return (
 		<Dialog open={open} onOpenChange={onOpenChange}>
 			<DialogTrigger asChild>
-				<div>
+				<div className="h-full">
 					<ProjectPreview
 						project={project}
-						className={cn("cursor-pointer", className)}
+						className={cn("flex h-full cursor-pointer flex-col", className)}
 					/>
 				</div>
 			</DialogTrigger>

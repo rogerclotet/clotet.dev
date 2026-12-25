@@ -7,6 +7,7 @@ image: /projects/garbuix.png
 link: https://garbuix.app
 repo: https://github.com/rogerclotet/garbuix
 date: 2025-12-28
+featured: true
 ---
 
 A small crossword game in Catalan, inspired by [Wordle](https://www.nytimes.com/games/wordle/) and [Paraulogic](https://www.vilaweb.cat/paraulogic/).

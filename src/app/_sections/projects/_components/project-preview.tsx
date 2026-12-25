@@ -36,7 +36,7 @@ export default function ProjectPreview({
 				</CardTitle>
 			</CardHeader>
 			<CardContent>{project.description}</CardContent>
-			<CardFooter>
+			<CardFooter className="mt-auto">
 				<ProjectLinks project={project} />
 			</CardFooter>
 		</Card>
