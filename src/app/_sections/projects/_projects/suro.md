@@ -5,6 +5,8 @@ description: A shared space for the people you share your daily life with
 category: mobileapp
 image: /projects/suro.png
 link: https://suroapp.cat
+appStore: https://apps.apple.com/app/id6780486033
+playStore: https://play.google.com/store/apps/details?id=dev.clotet.suro
 repo: https://github.com/rogerclotet/suro
 date: 2024-06-23
 featured: true

@@ -25,8 +25,8 @@ const en = {
 	collaboration:
 		"I'm always working on side projects and open to collaborating.",
 	getInTouch: "Feel free to get in touch!",
-	visit: "Visit",
-	sourceCode: "Source code",
+	website: "Website",
+	sourceCode: "Source",
 	close: "Close",
 	categories: {
 		website: "Website",
@@ -70,7 +70,7 @@ export const messages = {
 		collaboration:
 			"Sempre tinc projectes personals entre mans i estic obert a col·laborar.",
 		getInTouch: "No dubtis a contactar amb mi!",
-		visit: "Visita",
+		website: "Web",
 		sourceCode: "Codi font",
 		close: "Tanca",
 		categories: {
@@ -112,7 +112,7 @@ export const messages = {
 		collaboration:
 			"Siempre tengo proyectos personales entre manos y estoy abierto a colaborar.",
 		getInTouch: "¡No dudes en contactar conmigo!",
-		visit: "Visitar",
+		website: "Sitio web",
 		sourceCode: "Código fuente",
 		close: "Cerrar",
 		categories: {

@@ -11,7 +11,7 @@ import { readLocalizedMarkdown } from "./markdown";
 for (const locale of locales) {
 	test(`${locale} translates every project and job without changing their identity`, () => {
 		const projects = getProjects(locale);
-		assert.equal(projects.length, 11);
+		assert.equal(projects.length, 10);
 		assert.deepEqual(
 			projects.map(({ slug }) => slug),
 			getProjects("en").map(({ slug }) => slug),

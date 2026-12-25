@@ -14,6 +14,8 @@ export type Project = {
 	category: "website" | "webapp" | "mobileapp" | "game";
 	image: string;
 	link: string | null;
+	appStore?: string;
+	playStore?: string;
 	repo: string | null;
 	date: Date;
 	featured: boolean;
@@ -50,6 +52,8 @@ export function getProjects(locale: Locale = "en"): Project[] {
 				category: matterResult.data.category,
 				image: matterResult.data.image,
 				link: matterResult.data.link,
+				appStore: matterResult.data.appStore,
+				playStore: matterResult.data.playStore,
 				repo: matterResult.data.repo,
 				date: matterResult.data.date,
 				featured: matterResult.data.featured ?? false,
