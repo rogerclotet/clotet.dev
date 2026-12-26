@@ -16,8 +16,9 @@ const workExperience = [
 		logo: "/jobs/pensero.png",
 		url: "https://pensero.ai",
 		period: "June 2026 - Present",
-		text: `At Pensero, I work on a platform that helps companies transition to a more agentic approach to software development.
-We give engineering leaders visibility into how their teams work, where AI agents are improving productivity, and how these changes affect delivery and code quality.`,
+		text: `At Pensero, I build tools that help engineering leaders understand how AI agents affect their teams' productivity, delivery speed, and code quality.
+My team and I take full ownership of each feature we build. We work with AI agents throughout our day, from developing features to triaging bug reports and support requests.
+We guide the agents as they work and review every change. This lets us ship quickly while maintaining high standards for quality and security.`,
 	},
 	{
 		title: "Senior Software Engineer",
@@ -66,8 +67,9 @@ const translations = {
 	ca: {
 		Pensero: {
 			period: "Juny de 2026 - Actualitat",
-			text: `A Pensero treballo en una plataforma que ajuda les empreses a incorporar agents d'IA al procés de desenvolupament de programari.
-Ajudem els responsables d'enginyeria a entendre com treballen els seus equips, en quines tasques els agents d'IA milloren la productivitat i com afecten aquests canvis el lliurament de programari i la qualitat del codi.`,
+			text: `A Pensero desenvolupo eines que ajuden els responsables d'enginyeria a entendre com afecten els agents d'IA la productivitat dels equips, el ritme de lliurament i la qualitat del codi.
+Al meu equip ens fem responsables de cada funcionalitat de principi a fi. Treballem amb agents d'IA en el dia a dia, tant per desenvolupar funcionalitats com per classificar i prioritzar informes d'errors i sol·licituds de suport.
+Guiem els agents mentre treballen i revisem cada canvi. Això ens permet publicar millores amb rapidesa i mantenir un nivell alt de qualitat i seguretat.`,
 		},
 		Eventbrite: {
 			period: "Juny de 2024 - Juny de 2026",
@@ -98,8 +100,9 @@ Bona part de la meva feina se centrava en la concurrència i l'alta disponibilit
 	es: {
 		Pensero: {
 			period: "Junio de 2026 - Actualidad",
-			text: `En Pensero trabajo en una plataforma que ayuda a las empresas a incorporar agentes de IA al proceso de desarrollo de software.
-Ayudamos a los responsables de ingeniería a entender cómo trabajan sus equipos, en qué tareas los agentes de IA mejoran la productividad y cómo afectan estos cambios a la entrega de software y a la calidad del código.`,
+			text: `En Pensero desarrollo herramientas que ayudan a los responsables de ingeniería a entender cómo afectan los agentes de IA a la productividad de los equipos, al ritmo de entrega y a la calidad del código.
+Mi equipo y yo nos hacemos responsables de cada funcionalidad de principio a fin. Trabajamos con agentes de IA en el día a día, tanto para desarrollar funcionalidades como para clasificar y priorizar informes de errores y solicitudes de soporte.
+Guiamos a los agentes mientras trabajan y revisamos cada cambio. Así podemos entregar mejoras con rapidez y mantener un alto nivel de calidad y seguridad.`,
 		},
 		Eventbrite: {
 			period: "Junio de 2024 - Junio de 2026",
