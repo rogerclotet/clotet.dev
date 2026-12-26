@@ -39,8 +39,7 @@ I also took part in the on-call rotation to keep our services running reliably.`
 		text: `I worked at Perk, then called TravelPerk, as a senior full-stack software engineer. I used React on the frontend and Python with Django and Tornado on the backend.
 I helped migrate the frontend codebase from JavaScript with Flow to TypeScript, making it easier to maintain and finding bugs along the way.
 I contributed to shared backend projects and worked with the frontend and backend guilds to improve development practices and code quality.
-I also helped hire and onboard new teammates and improve our interview process.
-I left to improve my work-life balance and rejoined when remote work became an option.`,
+I also helped hire and onboard new teammates and improve our interview process.`,
 	},
 	{
 		title: "Senior Software Engineer",
