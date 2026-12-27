@@ -81,8 +81,7 @@ També vaig participar en els torns de guàrdia per garantir la fiabilitat dels 
 			text: `Vaig treballar a Perk, que aleshores es deia TravelPerk, com a enginyer sènior de programari full-stack. Feia servir React al frontend i Python amb Django i Tornado al backend.
 Vaig ajudar a migrar el codi del frontend de JavaScript amb Flow a TypeScript, cosa que en va facilitar el manteniment i ens va permetre detectar errors.
 Vaig contribuir a projectes compartits de backend i vaig treballar amb els grups de frontend i backend per millorar les pràctiques de desenvolupament i la qualitat del codi.
-També vaig ajudar a contractar i incorporar nous companys i a millorar el procés d'entrevistes.
-Vaig marxar per conciliar millor la vida laboral i personal, i hi vaig tornar quan es va oferir la possibilitat de treballar a distància.`,
+També vaig ajudar a contractar i incorporar nous companys i a millorar el procés d'entrevistes.`,
 		},
 		Typeform: {
 			period: "Març de 2020 - Novembre de 2021",
@@ -115,8 +114,7 @@ También participé en los turnos de guardia para garantizar la fiabilidad de lo
 			text: `Trabajé en Perk, que entonces se llamaba TravelPerk, como ingeniero sénior de software full-stack. Usaba React en el frontend y Python con Django y Tornado en el backend.
 Ayudé a migrar el código del frontend de JavaScript con Flow a TypeScript, lo que facilitó su mantenimiento y nos permitió detectar errores.
 Contribuí a proyectos compartidos de backend y trabajé con los grupos de frontend y backend para mejorar las prácticas de desarrollo y la calidad del código.
-También ayudé a contratar e incorporar nuevos compañeros y a mejorar el proceso de entrevistas.
-Me fui para conciliar mejor la vida laboral y personal, y volví cuando se ofreció la posibilidad de trabajar a distancia.`,
+También ayudé a contratar e incorporar nuevos compañeros y a mejorar el proceso de entrevistas.`,
 		},
 		Typeform: {
 			period: "Marzo de 2020 - Noviembre de 2021",
