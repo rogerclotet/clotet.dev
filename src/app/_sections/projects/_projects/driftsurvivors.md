@@ -4,7 +4,7 @@ slug: drift-survivors
 description: A mobile game inspired by Vampire Survivors
 category: game
 image: /projects/driftsurvivors.png
-link: https://play.google.com/store/apps/details?id=dev.clotet.driftsurvivors
+playStore: https://play.google.com/store/apps/details?id=dev.clotet.driftsurvivors
 repo: https://gitlab.com/rogerclotet/drift-survivors
 date: 2023-04-12
 ---

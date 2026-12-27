@@ -3,7 +3,7 @@ title: "Un flujo de GitLab CI para un juego de Android hecho con Godot"
 description: "Cómo automatizo las publicaciones de mi juego de Godot con integración continua"
 ---
 
-¿Hacía falta automatizar todo el proceso de compilación y publicación de mi juego [Drift Survivors](https://gitlab.com/drift-survivors/drift-survivors)? No. Soy el único desarrollador y podría compilarlo manualmente y subirlo a Google Play Console, como había hecho con otros juegos pequeños.
+¿Hacía falta automatizar todo el proceso de compilación y publicación de mi juego [Drift Survivors](https://gitlab.com/rogerclotet/drift-survivors)? No. Soy el único desarrollador y podría compilarlo manualmente y subirlo a Google Play Console, como había hecho con otros juegos pequeños.
 
 La cuestión es que, cuanto más automatizas, más fácil es desarrollar y volver al cabo de unos meses para añadir una funcionalidad o corregir un error. Si no, es probable que no recuerdes cómo se compilaba, qué almacén de claves o contraseña necesitas, o exactamente dónde subías las versiones en Google Play Console. Automatizar estos pasos me permite dedicar ese tiempo al juego.
 
@@ -151,4 +151,4 @@ Configurarlo requirió muchas pruebas y errores, pero me ahorra trabajo con cada
 
 ![Ejemplo de publicación](/blog/5_3_release.png)
 
-Creé esta configuración para mi juego [Drift Survivors](https://gitlab.com/drift-survivors/drift-survivors), que ya puedes conseguir gratis [en la Play Store](https://play.google.com/store/apps/details?id=dev.clotet.driftsurvivors). Puedes ver una versión actualizada de la configuración [aquí](https://gitlab.com/drift-survivors/drift-survivors/-/blob/main/.gitlab-ci.yml).
+Creé esta configuración para mi juego [Drift Survivors](https://gitlab.com/rogerclotet/drift-survivors), que ya puedes conseguir gratis [en la Play Store](https://play.google.com/store/apps/details?id=dev.clotet.driftsurvivors). Puedes ver una versión actualizada de la configuración [aquí](https://gitlab.com/rogerclotet/drift-survivors/-/blob/main/.gitlab-ci.yml).
