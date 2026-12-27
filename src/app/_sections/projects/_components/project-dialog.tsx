@@ -9,7 +9,7 @@ import {
 	DialogTitle,
 	DialogTrigger,
 } from "@/components/ui/dialog";
-import { useTranslations } from "@/lib/i18n/provider";
+import { useLocale, useTranslations } from "@/lib/i18n/provider";
 import type { Project } from "@/lib/projects/projects";
 import { cn } from "@/lib/utils";
 import CategoryIcon from "./category-icon";
@@ -27,6 +27,7 @@ export default function ProjectDialog({
 	open?: boolean;
 	onOpenChange?: (open: boolean) => void;
 }) {
+	const locale = useLocale();
 	const t = useTranslations();
 
 	return (
@@ -53,7 +54,11 @@ export default function ProjectDialog({
 					<div className="text-muted-foreground flex flex-row items-center gap-2">
 						{t.categories[project.category]}
 						<CategoryIcon category={project.category} />
-						{project.date.getFullYear()}
+						{project.date.toLocaleDateString(locale, {
+							month: "long",
+							year: "numeric",
+							timeZone: "UTC",
+						})}
 					</div>
 					{/* biome-ignore lint/security/noDangerouslySetInnerHtml: server-generated markdown HTML */}
 					<div dangerouslySetInnerHTML={{ __html: project.content }} />
