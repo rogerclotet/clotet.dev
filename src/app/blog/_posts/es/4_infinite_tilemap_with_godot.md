@@ -88,4 +88,4 @@ Los TileMap de Godot 4 son muy potentes. Han mejorado mucho respecto a los de Go
 
 La parte difícil era cambiar muchas casillas a la vez sin perjudicar el rendimiento. Un hilo separado con `call_deferred` funciona por ahora, aunque quizá tenga que revisarlo si añado más capas o elementos al TileMap.
 
-Puedes ver y usar la implementación completa aquí: <https://gitlab.com/drift-survivors/drift-survivors>
+Puedes ver y usar la implementación completa aquí: <https://gitlab.com/rogerclotet/drift-survivors>

@@ -3,7 +3,7 @@ title: "Un flux de GitLab CI per a un joc d'Android fet amb Godot"
 description: "Com automatitzo les publicacions del meu joc de Godot amb integració contínua"
 ---
 
-Calia automatitzar tot el procés de compilació i publicació del meu joc [Drift Survivors](https://gitlab.com/drift-survivors/drift-survivors)? No. Soc l'únic desenvolupador i podria compilar-lo manualment i pujar-lo a Google Play Console, com havia fet amb altres jocs petits.
+Calia automatitzar tot el procés de compilació i publicació del meu joc [Drift Survivors](https://gitlab.com/rogerclotet/drift-survivors)? No. Soc l'únic desenvolupador i podria compilar-lo manualment i pujar-lo a Google Play Console, com havia fet amb altres jocs petits.
 
 La qüestió és que, com més automatitzes, més fàcil és desenvolupar i tornar-hi al cap d'uns mesos per afegir una funcionalitat o corregir un error. Si no, és probable que no recordis com es compilava, quin magatzem de claus o contrasenya necessites, o exactament on pujaves les versions a Google Play Console. Automatitzar aquests passos em permet dedicar aquest temps al joc.
 
@@ -151,4 +151,4 @@ Configurar-ho va requerir moltes proves i errors, però m'estalvia feina amb cad
 
 ![Exemple de publicació](/blog/5_3_release.png)
 
-Vaig crear aquesta configuració per al meu joc [Drift Survivors](https://gitlab.com/drift-survivors/drift-survivors), que ja pots aconseguir gratis [a la Play Store](https://play.google.com/store/apps/details?id=dev.clotet.driftsurvivors). Pots veure una versió actualitzada de la configuració [aquí](https://gitlab.com/drift-survivors/drift-survivors/-/blob/main/.gitlab-ci.yml).
+Vaig crear aquesta configuració per al meu joc [Drift Survivors](https://gitlab.com/rogerclotet/drift-survivors), que ja pots aconseguir gratis [a la Play Store](https://play.google.com/store/apps/details?id=dev.clotet.driftsurvivors). Pots veure una versió actualitzada de la configuració [aquí](https://gitlab.com/rogerclotet/drift-survivors/-/blob/main/.gitlab-ci.yml).

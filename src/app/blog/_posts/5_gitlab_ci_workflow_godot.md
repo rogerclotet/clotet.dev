@@ -6,7 +6,7 @@ tags: ["ci", "gitlab", "android", "godot"]
 date: 2023-05-07
 ---
 
-Did I need to automate everything related to building and releasing my game [Drift Survivors](https://gitlab.com/drift-survivors/drift-survivors)? Of course not. I'm the only developer and I could simply do builds manually and upload them to the Google Play Console as I did with other small games I created.
+Did I need to automate everything related to building and releasing my game [Drift Survivors](https://gitlab.com/rogerclotet/drift-survivors)? Of course not. I'm the only developer and I could simply do builds manually and upload them to the Google Play Console as I did with other small games I created.
 
 The thing is, the more you automate, the easier it is to develop and, more importantly, to come back after a few months to add a new feature or fix some bug. Otherwise, it's likely you don't remember how the build worked, what keystore or password you need, or where exactly in the Google Play Console you uploaded versions. Automating those steps lets me spend that time working on the game.
 
@@ -154,4 +154,4 @@ Setting this up took a lot of trial and error, but it saves me work with each re
 
 ![Release example](/blog/5_3_release.png)
 
-This setup was created for my game [Drift Survivors](https://gitlab.com/drift-survivors/drift-survivors), which you can already get for free [in the Play Store](https://play.google.com/store/apps/details?id=dev.clotet.driftsurvivors), and you can see an updated version of the configuration [here](https://gitlab.com/drift-survivors/drift-survivors/-/blob/main/.gitlab-ci.yml).
+This setup was created for my game [Drift Survivors](https://gitlab.com/rogerclotet/drift-survivors), which you can already get for free [in the Play Store](https://play.google.com/store/apps/details?id=dev.clotet.driftsurvivors), and you can see an updated version of the configuration [here](https://gitlab.com/rogerclotet/drift-survivors/-/blob/main/.gitlab-ci.yml).

@@ -91,4 +91,4 @@ TileMaps are very powerful in Godot 4, they're surprisingly better than in Godot
 
 The difficult part was changing many tiles at once without hurting performance. A separate thread with `call_deferred` works for now, though I may need to revisit it if I add more layers or elements to the TileMap.
 
-You can see and use the full implementation here: <https://gitlab.com/drift-survivors/drift-survivors>
+You can see and use the full implementation here: <https://gitlab.com/rogerclotet/drift-survivors>
